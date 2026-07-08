@@ -1,16 +1,84 @@
-## Hi there 👋
+<h1 align="center">Hi 👋 I'm Urifatul Jannah</h1>
 
-<!--
-**jannahurifa04/jannahurifa04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+AI Engineer • Computer Vision • RAG • LLM
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building <b>VisionGuard AI</b> — An Intelligent AI-Powered CCTV Surveillance Platform
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<a href="https://www.linkedin.com/in/urifa-jannah-185177415">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:jannahurifa04@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 🚀 About Me
+
+- 🤖 AI Engineer
+- 👁️ Computer Vision Developer
+- 🧠 RAG & LLM Developer
+- 🐍 Python Developer
+- 📹 Creator of **VisionGuard AI**
+- 📱 Android AI Application Developer
+- 🌱 Always learning and building real-world AI systems
+
+---
+
+# 🛡️ VisionGuard AI
+
+VisionGuard AI is an intelligent CCTV surveillance platform combining:
+
+- 🎥 Real-time Video Analytics
+- 👤 YOLO11 Person Detection
+- 🎯 ByteTrack Multi-Object Tracking
+- 🚨 Behavior Analytics
+- 📸 Automatic Evidence Generation
+- 🧠 AI Memory (RAG)
+- 🤖 Ollama LLM Assistant
+- 📊 FastAPI Dashboard
+- 🗄 SQLite + ChromaDB
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+Python • Kotlin • SQL
+
+### AI
+
+YOLO11 • OpenCV • ByteTrack • RAG • Ollama • LLM
+
+### Backend
+
+FastAPI • SQLite • ChromaDB • REST API
+
+### Tools
+
+Git • GitHub • Docker
+
+---
+
+# 📫 Connect
+
+📧 Email
+
+jannahurifa04@gmail.com
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/urifa-jannah-185177415
+
+---
+
+⭐ Building VisionGuard AI one feature at a time.
